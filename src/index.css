@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --text-xxs: 0.625rem;
+  --text-xxs--line-height: 0.875rem;
+}
